@@ -1,0 +1,25 @@
+# secrets
+.env
+*.env
+!*.env.example
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# node / next
+node_modules/
+.next/
+.vercel/
+out/
+
+# logs (may contain archived message content)
+*.log
+
+# macOS
+.DS_Store
+
+# claude code local config (may contain tokens)
+.claude/
